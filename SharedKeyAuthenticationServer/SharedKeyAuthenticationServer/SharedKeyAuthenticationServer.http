@@ -1,0 +1,6 @@
+@SharedKeyAuthenticationServer_HostAddress = http://localhost:5130
+
+POST {{SharedKeyAuthenticationServer_HostAddress}}/auth/login
+Accept: application/json
+
+###

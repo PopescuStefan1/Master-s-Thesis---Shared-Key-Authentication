@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "SharedKeyAuthenticationClient.Features.Products.ProductsEndpoints",
+    "Method": "GetProducts",
+    "RelativePath": "products",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
